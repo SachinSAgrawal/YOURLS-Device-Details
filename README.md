@@ -17,8 +17,10 @@ Please make sure that you are following all local privacy laws while using this 
 ### Version 1
 This version uses WhichBrowser to parse the user-agent for device and browser information. <br>
 It also fetches the location of the click and local time based off of the IP address. <br>
-The information is displayed in a table in the stats page of each link below the click count graph. <br>
-If you really want to use this version, please check out the relevant [installation instructions](/version1/installation.md). <br>
+It only reads what YOURLS already logs, with no client-side tracking or device fingerprinting. <br>
+The information is shown in a **Visitors** tab on each link's stats page, with Timeline, Table and Summary views, a bot filter and search. <br>
+IP lookups are cached, and all visitor-supplied values (user agents, referrers) are escaped. <br>
+Please check out the relevant [installation instructions](/version1/installation.md), which include screenshots. <br>
 All relevant files are in the `version1` folder, anything else is for the most recent version (see below).
 
 ### Version 2
